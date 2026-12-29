@@ -3,6 +3,7 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+    color: white;
     scroll-behavior: smooth;
 }
 
@@ -153,8 +154,60 @@ section h1 {
 }
 
 .card p {
-    color: #dbd5f5;
+    color: #d5e0f5;
     margin: 10px;
+}
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.project-card {
+    width: 100%;
+    margin: 0;
+    text-align: left;
+}
+
+.project-card h2 {
+    color: #00d9ff;
+    margin-bottom: 12px;
+}
+
+.project-card p {
+    margin: 0;
+    line-height: 1.7;
+}
+
+.skills-card {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 18px;
+}
+
+.skill-category {
+    min-height: 110px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 18px;
+    border: 1px solid #00aaff55;
+    border-radius: 12px;
+    background: #0c1429;
+}
+
+.skill-category h3 {
+    margin-bottom: 8px;
+    color: #00d9ff;
+}
+
+.skill-category p {
+    margin: 0;
+    color: #d5e0f5;
+    line-height: 1.6;
 }
 
 .resume-card {
@@ -203,7 +256,7 @@ section h1 {
 }
 
 .email-link {
-    color: #f4f6f6;
+    color: #00d9ff;
     font-weight: bold;
     text-decoration: none;
 }
