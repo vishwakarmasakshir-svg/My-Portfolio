@@ -14,7 +14,7 @@ I am passionate about improving my technical skills and building real-world proj
 - CSS – Styling and responsive design
 - Python – Data analysis and programming
 - SQL – Database management and data queries
-- 
+  
 ## 📂 Projects
 
 ### 1. Banking Loan Data Analysis
