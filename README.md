@@ -11,11 +11,10 @@ I am passionate about improving my technical skills and building real-world proj
 ## 🚀 Technologies Used
 
 - HTML5 – Website structure
-- CSS3 – Styling and responsive design
+- CSS – Styling and responsive design
 - Python – Data analysis and programming
 - SQL – Database management and data queries
-- JavaScript – Interactive website functionality
-
+- 
 ## 📂 Projects
 
 ### 1. Banking Loan Data Analysis
